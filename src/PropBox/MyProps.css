@@ -1,0 +1,66 @@
+.container {
+  .container {
+  min-height: 100vh;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+}
+
+}
+.parents{
+    display: flex;              /* row banata hai */
+  gap: 25px;                  /* cards ke beech space */
+  justify-content: center;    /* center align */
+  align-items: center;
+  flex-wrap: wrap;            /* chhoti screen pe next row */
+  padding: 30px;
+  background: #111;
+}
+
+
+.box{
+width: 350px;
+height: 350px;
+padding: 25px;
+background: #1b1a1a;
+border-radius: 18px;
+text-align: center;
+box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.pic{
+    object-fit: cover;
+    height: 140px;
+    width: 140px;
+     border-radius: 50%;
+     border: 5px solid #fff;
+     display: block;
+     margin: 0 auto 20px auto;
+}
+
+.name,
+.age {
+  display: inline;
+  font-weight: bold;
+  font-size: 24px;
+  color: #fff;
+}
+.age {
+  color: #ffd700;
+  margin-left: 6px;
+}
+
+.description {
+  margin-top: 15px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+  transition: 0.3s ease;
+}
